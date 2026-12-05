@@ -1,0 +1,31 @@
+%% Sequence diagram: page load and language switch (FR-01, FR-02, FR-11).
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant H as index.html (RU text inline)
+    participant I as i18n.js
+    participant D as Dictionaries (ru.js, en.js, kk.js)
+    participant L as localStorage
+
+    V->>B: Open https://24b031919.freedev.app
+    B->>H: Load page over HTTPS
+    H-->>V: Russian content is readable at once (no-JS fallback)
+    B->>D: Load dictionaries (defer)
+    B->>I: Run init()
+    I->>L: getItem("lang")
+    alt saved language exists (en or kk)
+        L-->>I: "en"
+        I->>D: Read en strings
+        I->>B: Replace text of every [data-i18n] element,<br/>set html lang, title, meta description
+    else nothing saved or storage blocked
+        I->>B: Keep Russian, html lang = ru
+    end
+    V->>B: Click data-testid="lang-kk"
+    B->>I: setLanguage("kk")
+    I->>D: Read kk strings
+    alt key missing in kk
+        I->>D: Fall back to ru string for that key
+    end
+    I->>B: Update texts, html lang = kk,<br/>title, meta, aria-pressed on buttons
+    I->>L: setItem("lang", "kk")
+    B-->>V: Same scroll position, page now in Kazakh

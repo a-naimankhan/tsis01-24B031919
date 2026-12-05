@@ -1,0 +1,18 @@
+%% Sitemap: one page with anchored sections, plus a 404 page.
+%% Order follows the visitor path agreed in T1 (projects before education).
+flowchart TD
+    Root["index.html<br/>(one page, RU default)"]
+    Header["Sticky header<br/>name · section links · RU / EN / KK"]
+    Root --> Header
+    Root --> S1["#intro<br/>data-section=intro"]
+    Root --> S2["#projects<br/>data-section=projects"]
+    Root --> S3["#activities<br/>data-section=activities"]
+    Root --> S4["#education<br/>data-section=education"]
+    S4 --> S4a["#subjects<br/>data-section=subjects"]
+    Root --> S5["#plans<br/>data-section=plans"]
+    Root --> S6["#contact<br/>data-section=contact"]
+    Root --> S7["#privacy<br/>data-section=privacy"]
+    S6 --> Ext["External profiles (HTTPS, new tab)<br/>Telegram · LinkedIn · GitHub · LeetCode"]
+    S2 --> Repos["Public GitHub repositories"]
+    NotFound["404.html<br/>link back to index.html"]
+    NotFound -.-> Root

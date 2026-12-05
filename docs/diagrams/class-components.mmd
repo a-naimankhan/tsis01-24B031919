@@ -1,0 +1,62 @@
+%% Class diagram of the front-end components (no backend, no build step).
+classDiagram
+    direction LR
+
+    class IndexPage {
+        <<index.html>>
+        +html lang
+        +sections data-section
+        +elements data-i18n key
+        +buttons data-testid lang-ru, lang-en, lang-kk, menu
+    }
+
+    class Stylesheet {
+        <<css/styles.css>>
+        +design tokens (CSS variables)
+        +layout 375 / 768 / 1200 px
+        +prefers-reduced-motion
+    }
+
+    class I18n {
+        <<js/i18n.js>>
+        -supported : ru, en, kk
+        -fallback : ru
+        +init()
+        +setLanguage(lang)
+        -applyTexts(dict)
+        -applyMeta(dict)
+        -saveChoice(lang)
+    }
+
+    class Dictionary {
+        <<js/lang/ru.js, en.js, kk.js>>
+        +key : text
+        +meta.title
+        +meta.description
+    }
+
+    class Navigation {
+        <<js/nav.js>>
+        +toggleMenu()
+        +closeMenuOnLinkClick()
+        +highlightActiveSection()
+    }
+
+    class LocalStorage {
+        <<browser>>
+        +lang
+    }
+
+    class NotFoundPage {
+        <<404.html>>
+        +link home
+    }
+
+    IndexPage ..> Stylesheet : styled by
+    IndexPage ..> I18n : loads
+    IndexPage ..> Navigation : loads
+    I18n "1" --> "3" Dictionary : reads
+    I18n --> LocalStorage : saves choice
+    I18n --> IndexPage : updates texts and lang
+    Navigation --> IndexPage : menu and active link
+    NotFoundPage ..> Stylesheet : styled by
