@@ -42,14 +42,14 @@ In scope:
 - Full Russian, English and Kazakh content, navigation, buttons, validation messages and metadata.
 - Language order RU, EN, KK with Russian as the default, because the main audience is the local IT market.
 - Sticky top navigation with section anchors; mobile menu on small screens; language buttons always visible.
-- Contact links (GitHub, LinkedIn, Telegram, email) and a validated contact form that opens the visitor's email client.
+- Contact links (Telegram, LinkedIn, GitHub, LeetCode); no email address, phone number or contact form.
 - Static deployment on InfinityFree free subdomain over HTTPS.
 
 ## Constraints
 
 - Deadline: 2026-12-06 23:59 (UTC+5). Individual work.
 - Hosting: InfinityFree free plan (`24b031919.freedev.app`). PHP `mail()` is not available on the free plan,
-  so the site cannot send email from the server.
+  so the site cannot send email from the server; this supports the decision to have no contact form.
 - No paid hosting, domains or AI subscriptions bought for this project.
 - Public repository: no secrets, passwords, phone number, home address, grades or documents, including history.
 - HTTPS for every platform, URL and asset; UTF-8 everywhere.
@@ -75,7 +75,8 @@ In scope:
 - Blog or diary: planned as a future improvement; content is kept separate from layout so it can be added later.
 - Payments, analytics, cookies and third-party trackers.
 - Self-rated skill bars and decorative animation.
-- Server-side form processing (not possible on the free plan, see Constraints).
+- Contact form and email address: the target visitors (recruiters, engineers) already use Telegram and LinkedIn,
+  and a form would collect personal data and need a third-party service.
 
 ## Requirements overview
 
@@ -99,13 +100,13 @@ Priority: high = needed for the definition of done; medium = improves quality; l
 | 5 | Privacy and security baseline | NFR-04, NFR-05 | high | 1 |
 | 6 | Content separated into per-language dictionaries | NFR-07 | medium | 1 |
 | 7 | First deployment to InfinityFree (prototype) | NFR-05 | high | 1 |
-| 8 | Contact form with three-language validation | FR-08, US-05 | high | 2 |
+| 8 | Contact section with professional links | FR-08, US-05 | high | 1 |
 | 9 | Remember language choice | FR-02 | medium | 2 |
 | 10 | No-JavaScript fallback and 404 page | FR-11 | medium | 2 |
 | 11 | Performance and browser compatibility pass | NFR-06, NFR-08 | medium | 2 |
 | 12 | Fixes from testing, peer test and agentic review | all | high | 2 |
 
 Iteration 1 (2026-12-05): working one-page site with all required content in three languages, deployed as a prototype.
-Iteration 2 (2026-12-06): form, persistence, fallback, quality pass, test and review fixes, final release `v1.0`.
+Iteration 2 (2026-12-06): persistence, fallback, quality pass, test and review fixes, final release `v1.0`.
 
 Changes after each teacher supervision checkpoint are recorded in [08_checkpoints.md](08_checkpoints.md).
