@@ -22,14 +22,14 @@ orientation. No template look (no gradients, glass cards or skill bars).
 | --- | --- | --- |
 | 1 | Recruiter / HR | Name, role, availability, key facts and a contact path within one screen |
 | 2 | Team lead / engineer | Real projects: role, stack, outcome, code links |
-| 3 | Teacher (TSIS #01 assessment) | All required sections in KK, RU and EN, engineering evidence |
+| 3 | Teacher (TSIS #01 assessment) | All required sections in RU, EN and KK, engineering evidence |
 | 4 | Classmates, acquaintances | Activities, hobbies, plans |
 
 ## User goals
 
 - G-01: Understand who Aibar is and what he is looking for in under a minute.
 - G-02: See evidence of skills through projects rather than self-rated lists.
-- G-03: Read the whole site in Kazakh, Russian or English.
+- G-03: Read the whole site in Russian, English or Kazakh.
 - G-04: Contact Aibar without searching for details, on any device.
 - G-05: Know what the site does with visitor data.
 
@@ -39,7 +39,8 @@ In scope:
 
 - One page with sections in this order: intro, projects, activities, education, plans, contact, privacy
   (marked with `data-section`, as required by the automated checks).
-- Full Kazakh, Russian and English content, navigation, buttons, validation messages and metadata.
+- Full Russian, English and Kazakh content, navigation, buttons, validation messages and metadata.
+- Language order RU, EN, KK with Russian as the default, because the main audience is the local IT market.
 - Sticky top navigation with section anchors; mobile menu on small screens; language buttons always visible.
 - Contact links (GitHub, LinkedIn, Telegram, email) and a validated contact form that opens the visitor's email client.
 - Static deployment on InfinityFree free subdomain over HTTPS.
@@ -61,7 +62,7 @@ In scope:
 | ID | Risk | Likelihood | Impact | Mitigation |
 | --- | --- | --- | --- | --- |
 | RISK-01 | Deadline is about 1.5 days away | High | High | Small scope, two short iterations, required items first |
-| RISK-02 | Kazakh or Russian translation is wrong or machine-like | Medium | High | Owner reviews every string; one dictionary per language |
+| RISK-02 | Kazakh or English translation is wrong or machine-like | Medium | High | Owner reviews every string; one dictionary per language |
 | RISK-03 | Personal data is overshared (repo is public) | Medium | High | Public/private/omitted classification in T2; review before each commit |
 | RISK-04 | AI-generated text contains false or inflated claims | Medium | High | Every claim checked by the owner; only real projects and results |
 | RISK-05 | Automated checker misses a required marker | Medium | High | Marker checklist in AGENTS.md; dedicated tests in tests.csv |
