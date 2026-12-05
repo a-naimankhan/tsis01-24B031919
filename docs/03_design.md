@@ -27,6 +27,7 @@ InfinityFree `htdocs/`.
 src/
   index.html        one page; Russian text inline; data-section, data-i18n and data-testid markers
   404.html          custom not-found page
+  fonts/            IBM Plex Sans (400, 700) and IBM Plex Mono (400), woff2, latin + cyrillic + cyrillic-ext; OFL.txt
   css/styles.css    design tokens, layout, responsive rules, focus and motion rules
   js/lang/ru.js     dictionary: key -> Russian text (also page title and meta description)
   js/lang/en.js     dictionary: key -> English text
@@ -88,8 +89,8 @@ Direction "tech brutalism", decided with the owner in T1:
 | Muted text | grey `#9aa39d` | Labels, metadata |
 | Accent | acid green `#3dff7a` | Status tag, active link, focus ring, key numbers |
 | Lines | `#2a2f2c` | Thin grid and card borders |
-| Display type | system grotesque stack, very bold, very large | Name and section titles |
-| Label type | system monospace stack, small, uppercase | Section numbers (`01 / PROJECTS`), dates, tags |
+| Display and body type | IBM Plex Sans 700 / 400 (self-hosted) | Name and section titles very bold and very large; body text |
+| Label type | IBM Plex Mono 400 (self-hosted), small, uppercase | Section numbers (`01 / PROJECTS`), dates, tags |
 
 Rules: sharp corners, no gradients, no glass, no shadows, no skill bars. Motion only for the intro reveal,
 active-link change and hover; all of it is disabled under `prefers-reduced-motion`. Colour pairs are checked
@@ -103,11 +104,13 @@ for WCAG 2.1 AA contrast during testing (NFR-03).
 | D-02 | One page with anchored sections | Separate page per section | Simple navigation, language switch exists once, matches recruiter "scroll once" reading | Long page; sections have no separate URLs beyond `#anchors` |
 | D-03 | Client-side dictionaries with Russian inline in HTML | Three pre-rendered copies (`/ru/`, `/en/`, `/kk/`) | One HTML file to maintain; instant switch without reload; content separate from layout | English and Kazakh need JavaScript (Russian is the fallback); search engines index Russian first |
 | D-04 | No contact form; professional links only | Mail-client form; third-party form service | No visitor data collected; no third-party service or secrets; nothing to validate or abuse | No in-page message option; visitors must use Telegram or LinkedIn |
-| D-05 | System font stacks, no web fonts | Self-hosted open-license fonts; Google Fonts | No downloads, no licence tracking, no third-party requests (privacy), zero font loading time | Less typographic control; look varies slightly between Windows, macOS and phones |
+| D-05 | One self-hosted font family (IBM Plex Sans + Plex Mono, OFL 1.1) | System font stacks; Google Fonts CDN | Same look on every device; full Kazakh Cyrillic support (verified); files served from our own domain, so no third-party requests | About 130 KB of font files to load; licence must be tracked (see LICENSES.md) |
 | D-06 | Language buttons outside the mobile menu | Buttons inside the menu | One tap to switch language on any device (NFR-02); fewer steps for automated checks | Header on 375 px is denser; labels must stay short (RU / EN / KZ) |
 
 ## Reused components
 
-No third-party code, libraries, fonts, icons or images are used in v1.0: all HTML, CSS and JavaScript is written
-for this project and fonts come from the visitor's operating system. If anything is reused later it is listed with
-source, owner and licence in [LICENSES.md](../LICENSES.md).
+The only reused component is the IBM Plex font family (OFL 1.1), self-hosted in `src/fonts/` with its licence
+text. Nine woff2 subset files (latin, cyrillic, cyrillic-ext) were downloaded from Fontsource on 2026-12-05;
+a rendering check confirmed that all Kazakh letters (Ә Ғ Қ Ң Ө Ұ Ү Һ І, upper and lower case) come from Plex,
+not from a fallback font. No third-party code, icons or images are used; all HTML, CSS and JavaScript is written
+for this project. Details are in [LICENSES.md](../LICENSES.md).

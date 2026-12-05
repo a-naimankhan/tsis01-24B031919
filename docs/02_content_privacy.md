@@ -35,7 +35,7 @@ Images and external items:
 | --- | --- |
 | Photographs | None in v1.0 (decision: the typographic design does not need one, and no image rights need to be managed) |
 | Icons and logos | None planned; links are text labels. Any icon added later is listed in [LICENSES.md](../LICENSES.md) with source, owner and license |
-| Fonts | Chosen in T3 (design); listed in [LICENSES.md](../LICENSES.md) with license |
+| Fonts | IBM Plex Sans and IBM Plex Mono, self-hosted; owner IBM Corp.; SIL Open Font License 1.1; listed in [LICENSES.md](../LICENSES.md) |
 | Certificates and documents | None published |
 
 ## Public / private / omitted
@@ -77,7 +77,7 @@ Both permissions were confirmed by the owner on 2026-12-05. Names of the people 
 | Risk | Example in this project | Likelihood | Mitigation |
 | --- | --- | --- | --- |
 | Oversharing | Public repository and website make any detail permanent, including in Git history | Medium | Classification table above; review of every commit before push; no email, phone or address anywhere |
-| Copyright | Fonts, icons or photos taken from the web without a license | Low | No photos or logos; only fonts with an open license, listed in LICENSES.md |
+| Copyright | Fonts, icons or photos taken from the web without a license | Low | No photos or logos; the only reused asset is IBM Plex under the SIL Open Font License 1.1, shipped with its licence text and listed in LICENSES.md |
 | False claims | AI drafts tend to inflate ("expert", "led the team"); unverifiable tournament result | Medium | Owner checks every sentence; roles described by what he did, confirmed by commits; tournament result stated plainly without exaggeration |
 | Bias in generated text | AI text may be generic, overly promotional, or culturally off in Kazakh and Russian translations | Medium | Owner rewrites in his own voice and reviews all three languages; no machine translation is published unreviewed |
 | Account security | Leaked hosting or GitHub credentials let someone deface the site | Low | Unique passwords; sign-in confirmation codes sent to the owner's email on GitHub and InfinityFree (an authenticator app would be stronger and is the next step); no secrets in the repository; during this review a committed `.env` file was noticed in one of the owner's older repositories and reported to him |
