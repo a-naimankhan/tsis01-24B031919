@@ -65,12 +65,12 @@ Images and external items:
 
 | Person | What is published | Permission |
 | --- | --- | --- |
-| Repository owner of KeyFive WMS (`ainiddin`) | Link to the public repository and a description of the owner's own part | Not asked yet. Asked before release; if not given, the project is described without a link |
-| OptoMarket teammates | "Team of three" and a link to the public repository (its README lists their names) | Not asked yet. Asked before release; if not given, the project is described without a link |
+| Repository owner of KeyFive WMS (`ainiddin`) | Link to the public repository and a description of the owner's own part | Given (asked by message, 2026-12-05) |
+| OptoMarket teammates | "Team of three" and a link to the public repository (its README lists their names) | Given (asked by message, 2026-12-05) |
 | Freelance client | Nothing that identifies the client | Not needed |
 | Family members | Nothing | Not needed |
 
-The final status of each permission is recorded here before the `v1.0` tag.
+Both permissions were confirmed by the owner on 2026-12-05. Names of the people are still not shown on the site.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
 
@@ -80,7 +80,7 @@ The final status of each permission is recorded here before the `v1.0` tag.
 | Copyright | Fonts, icons or photos taken from the web without a license | Low | No photos or logos; only fonts with an open license, listed in LICENSES.md |
 | False claims | AI drafts tend to inflate ("expert", "led the team"); unverifiable tournament result | Medium | Owner checks every sentence; roles described by what he did, confirmed by commits; tournament result stated plainly without exaggeration |
 | Bias in generated text | AI text may be generic, overly promotional, or culturally off in Kazakh and Russian translations | Medium | Owner rewrites in his own voice and reviews all three languages; no machine translation is published unreviewed |
-| Account security | Leaked hosting or GitHub credentials let someone deface the site | Low | Strong unique passwords and two-factor authentication on GitHub and InfinityFree; no secrets in the repository; during this review a committed `.env` file was noticed in one of the owner's older repositories and reported to him |
+| Account security | Leaked hosting or GitHub credentials let someone deface the site | Low | Unique passwords; sign-in confirmation codes sent to the owner's email on GitHub and InfinityFree (an authenticator app would be stronger and is the next step); no secrets in the repository; during this review a committed `.env` file was noticed in one of the owner's older repositories and reported to him |
 
 ## Contact method
 

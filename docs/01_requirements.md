@@ -67,7 +67,7 @@ In scope:
 | RISK-04 | AI-generated text contains false or inflated claims | Medium | High | Every claim checked by the owner; only real projects and results |
 | RISK-05 | Automated checker misses a required marker | Medium | High | Marker checklist in AGENTS.md; dedicated tests in tests.csv |
 | RISK-06 | Free hosting outage, SSL delay or DNS propagation delay | Medium | Medium | Deploy a prototype early; source backed up on GitHub |
-| RISK-07 | Hosting or GitHub account compromise | Low | High | Strong unique passwords and 2FA; no credentials in the repository |
+| RISK-07 | Hosting or GitHub account compromise | Low | High | Unique passwords and email sign-in confirmation codes; no credentials in the repository |
 
 ## Exclusions
 
