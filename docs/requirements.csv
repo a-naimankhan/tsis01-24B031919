@@ -1,1 +1,39 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch the language between Kazakh, Russian and English from every main page; switching updates all text and the <html lang> attribute",high,1
+FR-02,FR,,The site remembers the selected language in the browser and restores it on the next visit,medium,2
+FR-03,FR,,"Intro section shows name, one-line positioning, availability status and a contact button",high,1
+FR-04,FR,,"Projects section lists projects with title, role, stack, outcome and a link only when it is safe to publish",high,1
+FR-05,FR,,"Activities section shows achievements, extracurricular activities and hobbies",high,1
+FR-06,FR,,"Education section shows KBTU, the Information Systems major, year of study, previous high school and completed subjects with accurate short descriptions",high,1
+FR-07,FR,,Plans section describes future study and career plans,medium,1
+FR-08,FR,,"Contact section provides professional links and a contact form with validation messages in the current language; a valid form opens the visitor's email client with a pre-filled message",high,2
+FR-09,FR,,"Privacy section states what data the site stores, that there are no cookies or analytics and that the form sends nothing to a server",high,1
+FR-10,FR,,"Sticky navigation links to every section and highlights the current one; on small screens sections are in a menu while language buttons stay visible",high,1
+FR-11,FR,,"If JavaScript fails the page still shows complete English content, and unknown URLs show a custom 404 page with a link home",medium,2
+NFR-01,NFR,,Responsiveness: layout is usable from 375 px to 1920 px wide with no horizontal scrolling at 375 px,high,1
+NFR-02,NFR,,Usability: any section is reachable with at most two clicks or taps and the language with one tap from any scroll position,high,1
+NFR-03,NFR,,"Accessibility: semantic landmarks, alt text for every image, full keyboard navigation with visible focus, WCAG 2.1 AA colour contrast and reduced motion when the user prefers it",high,1
+NFR-04,NFR,,"Privacy: no phone number, home address, grades, documents or private photos appear on the site or in the repository history",high,1
+NFR-05,NFR,,"Security: site and all assets load over HTTPS only, no secrets are stored in the repository, form input is validated and length-limited and external links use rel=noopener noreferrer",high,1
+NFR-06,NFR,,Performance: total page weight under 1 MB and Lighthouse mobile performance score of at least 90,medium,2
+NFR-07,NFR,,Maintainability: text lives in one dictionary per language separate from layout; no framework or build step; adding a section or language needs no layout rewrite,medium,1
+NFR-08,NFR,,"Compatibility: works in current Chrome, Firefox and Edge on desktop and in Chrome on Android and Safari on iOS",medium,2
+US-01,US,FR-01,"As a recruiter who reads Russian or Kazakh, I want to switch the site to my language so that I understand every detail",high,1
+AC-01,AC,US-01,"Given any part of the page, When I press RU, Then all visible text, navigation labels, buttons and the page title are in Russian and <html lang> is ru",high,1
+AC-02,AC,US-01,"Given I selected KK earlier, When I reload or reopen the site, Then the page opens in Kazakh",medium,2
+US-02,US,FR-03,"As a recruiter, I want to see who Aibar is and what he is looking for on the first screen so that I can decide quickly whether to read further",high,1
+AC-03,AC,US-02,"Given I open the site on desktop or mobile, When the first screen loads, Then I see the name, the positioning line, the availability status and a contact button without scrolling",high,1
+US-03,US,FR-04,"As a team lead, I want to see real projects with role, stack and outcome so that I can judge technical skills",high,1
+AC-04,AC,US-03,"Given the projects section, When I look at any project, Then it shows title, role, stack and outcome, and any external link uses HTTPS and opens in a new tab",high,1
+US-04,US,FR-06,"As a recruiter, I want to see where and what Aibar studies so that I can match him to internship requirements",high,1
+AC-05,AC,US-04,"Given the education section, When I read it, Then KBTU, Information Systems, the year of study, the previous high school and completed subjects with descriptions are shown and no grades are shown",high,1
+US-05,US,FR-08,"As a recruiter, I want to contact Aibar directly from the site so that I do not have to search for his details",high,2
+AC-06,AC,US-05,"Given the contact form, When I submit it with an empty field or an invalid email, Then an error message in the current language appears next to that field and nothing is sent",high,2
+AC-07,AC,US-05,"Given all fields are valid, When I submit the form, Then my email client opens with a message to Aibar pre-filled with my text",high,2
+US-06,US,FR-10,"As a mobile visitor, I want to move between sections on my phone so that I can find information without zooming",high,1
+AC-08,AC,US-06,"Given a 375 px wide screen, When I open the menu and tap a section, Then the page scrolls to that section, the menu closes and there is no horizontal scrolling",high,1
+AC-11,AC,US-06,"Given a 375 px wide screen, When the page loads, Then the KK, RU and EN buttons are visible without opening the menu",high,1
+US-07,US,FR-09,"As a privacy-aware visitor, I want to know what the site does with my data so that I can trust it",high,1
+AC-09,AC,US-07,"Given the privacy section, When I read it, Then it says the site uses no cookies or analytics, stores only the language choice in my browser and the form sends nothing to a server",high,1
+US-08,US,FR-10,"As a keyboard-only visitor, I want to use the whole site without a mouse so that the site is accessible to me",medium,1
+AC-10,AC,US-08,"Given I use only the keyboard, When I press Tab from the top of the page, Then focus moves through the skip link, navigation, language buttons and form fields in order with a visible focus indicator",medium,1
