@@ -1,8 +1,17 @@
 # Custom not-found page (FR-11)
 ErrorDocument 404 /404.html
 
+# No directory listings for /css/, /js/, /fonts/ (agent review R-06)
+Options -Indexes
+
 # HTTPS only (NFR-05): redirect plain HTTP to HTTPS
 RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Basic security headers (agent review R-06); skipped silently if the module is off
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "no-referrer"
+</IfModule>

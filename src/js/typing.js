@@ -1,9 +1,10 @@
 /*
- * typing.js — the status line types itself, erases and types again.
+ * typing.js — the status line types itself once (on load and after each language switch).
  *
  * Only decoration: the real text stays in .type-full (read by screen readers, translated by
  * i18n.js). This script copies it letter by letter into .type-live, which is aria-hidden.
  * With prefers-reduced-motion the effect does not start and the static text is shown.
+ * One pass takes under 3 s and then stops, so there is no motion longer than 5 s (WCAG 2.2.2).
  */
 (function () {
   "use strict";
@@ -17,9 +18,6 @@
   if (!full || !live) return;
 
   var TYPE_MS = 55;     // per letter while typing
-  var ERASE_MS = 25;    // per letter while erasing
-  var HOLD_MS = 2400;   // pause with the whole text shown
-  var GAP_MS = 500;     // pause on an empty line
   var timer = null;
 
   function schedule(fn, ms) { timer = window.setTimeout(fn, ms); }
@@ -27,18 +25,13 @@
   function type(text, i) {
     live.textContent = text.slice(0, i);
     if (i < text.length) schedule(function () { type(text, i + 1); }, TYPE_MS);
-    else schedule(function () { erase(text, i); }, HOLD_MS);
+    else box.classList.remove("is-typing");   // done: show the static text, caret stops
   }
 
-  function erase(text, i) {
-    live.textContent = text.slice(0, i);
-    if (i > 0) schedule(function () { erase(text, i - 1); }, ERASE_MS);
-    else schedule(start, GAP_MS);
-  }
-
-  // Each cycle reads the current text, so a language switch is picked up automatically.
+  // Reads the current text, so the new language is typed after a switch.
   function start() {
     window.clearTimeout(timer);
+    box.classList.add("is-typing");
     type(full.textContent, 0);
   }
 
@@ -47,6 +40,5 @@
     new MutationObserver(start).observe(full, { childList: true, characterData: true, subtree: true });
   }
 
-  box.classList.add("is-typing");
   start();
 })();

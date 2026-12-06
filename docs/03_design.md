@@ -46,7 +46,8 @@ Responsibilities:
 - **i18n.js** replaces texts, updates `<html lang>`, title and meta description, marks the active button and
   saves the choice.
 - **nav.js** opens and closes the mobile menu and highlights the section currently on screen.
-- **typing.js** only decorates: it retypes the status line in a loop; the real text stays in the page for
+- **typing.js** only decorates: it types the status line once on load and after each language switch
+  (under 3 s, then it stops, WCAG 2.2.2; changed after agent review R-01); the real text stays in the page for
   screen readers and translation, and nothing moves when the visitor prefers reduced motion.
 - **styles.css** contains all visual rules; no inline styles.
 

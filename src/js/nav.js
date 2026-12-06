@@ -33,6 +33,11 @@
     }
   });
 
+  // Keyboard: leaving the menu with Tab closes it, so it does not stay open over the content.
+  list.addEventListener("focusout", function (event) {
+    if (!event.relatedTarget || !event.relatedTarget.closest(".site-nav")) setOpen(false);
+  });
+
   // Tap outside the header closes the menu.
   document.addEventListener("click", function (event) {
     if (button.getAttribute("aria-expanded") === "true" && !event.target.closest(".site-header")) {

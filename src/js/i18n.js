@@ -69,7 +69,7 @@
     applyTexts(dict);
     applyMeta(dict, lang);
     saveChoice(lang);
-    window.scrollTo(x, y);
+    window.scrollTo({ left: x, top: y, behavior: "instant" });
   }
 
   function init() {

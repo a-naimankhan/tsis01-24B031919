@@ -46,7 +46,6 @@ classDiagram
         <<js/typing.js>>
         +start()
         -type(text, i)
-        -erase(text, i)
     }
 
     class LocalStorage {
@@ -67,5 +66,5 @@ classDiagram
     I18n --> IndexPage : updates texts and lang
     Navigation --> IndexPage : menu and active link
     IndexPage ..> Typing : loads
-    Typing --> IndexPage : retypes status line
+    Typing --> IndexPage : types status line once
     NotFoundPage ..> Stylesheet : styled by

@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-Test log: [tests.csv](tests.csv) (25 tests on 2026-12-06; every acceptance criterion AC-01…AC-11 is covered
+Test log: [tests.csv](tests.csv) (27 tests on 2026-12-06; every acceptance criterion AC-01…AC-11 is covered
 at least once). Traceability: requirement (FR/NFR) → user story → acceptance criterion → test → result,
 using the `parent` column of [requirements.csv](requirements.csv) and the `ac_id` column of tests.csv.
 
@@ -15,7 +15,7 @@ using the `parent` column of [requirements.csv](requirements.csv) and the `ac_id
 | AC-07 contact labels, no email or phone | T-08 | PASS |
 | AC-08 mobile menu | T-09 | PASS |
 | AC-09 privacy statement | T-11 (FAIL), T-21 local retest, T-24 live retest | PASS after fix |
-| AC-10 keyboard order | T-12 | PASS |
+| AC-10 keyboard order | T-12, T-27 (after review fixes) | PASS |
 | AC-11 language buttons on 375 px | T-10 | PASS |
 
 ## Automated checks
@@ -65,6 +65,7 @@ while reviewing the deployed site, and Safari on an iPhone in the manual test. F
 | Contact button below the fold at 1280 × 800 (T-03) | Automated check | Smaller intro padding and name size | T-04 PASS locally at four screen sizes, T-23 PASS on the live site |
 | Privacy text said "no cookies", but the hosting sets `__test` (T-11) | Automated check of `document.cookie` | Text in three languages, FR-09, AC-09 and T2 now name the hosting cookie | T-21 PASS locally, T-24 PASS on the live site |
 | Without JavaScript the live site shows only the hosting's anti-bot page (T-20) | Raw request of `index.html` | Cannot be fixed on the free plan | Recorded as a known limitation |
+| Endless typing loop (WCAG 2.2.2), mobile focus order, no-JS language buttons and three smaller issues | Agent code review R-01…R-08 ([05_ai_review.md](05_ai_review.md)) | Six accepted, one corrected, one rejected | T-26, T-27 PASS locally |
 | Name wrapped mid-word at 375 px; language buttons' accessible names differed from their labels | Checks during implementation (T4) | See [evidence/first-output/README.md](evidence/first-output/README.md) | Rechecked before the first commit |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
