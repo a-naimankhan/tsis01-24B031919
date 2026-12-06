@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Айбар Найманхан — бэкенд-разработчик, студент КБТУ</title>
+  <meta name="description" content="Айбар Найманхан — студент 3 курса КБТУ (Информационные системы). Бэкенд на Go и Python, проекты, учёба и контакты.">
+  <meta name="theme-color" content="#0b0d0c">
+  <link rel="preload" href="fonts/ibm-plex-sans-cyrillic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/lang/ru.js" defer></script>
+  <script src="js/lang/en.js" defer></script>
+  <script src="js/lang/kk.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержанию</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#intro" aria-label="Айбар Найманхан — в начало" data-i18n-attr="aria-label:brand.label">A.NAIMANKHAN</a>
+
+      <nav class="site-nav" aria-label="Разделы" data-i18n-attr="aria-label:nav.label">
+        <button class="menu-button" type="button" data-testid="menu" aria-expanded="false" aria-controls="nav-list">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="visually-hidden" data-i18n="nav.menu">Меню</span>
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#projects"><span class="num">01</span> <span data-i18n="nav.projects">Проекты</span></a></li>
+          <li><a href="#activities"><span class="num">02</span> <span data-i18n="nav.activities">Активности</span></a></li>
+          <li><a href="#education"><span class="num">03</span> <span data-i18n="nav.education">Учёба</span></a></li>
+          <li><a href="#plans"><span class="num">04</span> <span data-i18n="nav.plans">Планы</span></a></li>
+          <li><a href="#contact"><span class="num">05</span> <span data-i18n="nav.contact">Контакты</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Язык сайта" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="true" lang="ru">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false" lang="kk">KZ</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section id="intro" class="section intro" data-section="intro" aria-labelledby="intro-title">
+      <p class="label"><span class="label-num">00</span> / <span data-i18n="intro.label">Привет</span></p>
+      <h1 id="intro-title" class="intro-name">
+        <span data-i18n="intro.first">Айбар</span>
+        <span data-i18n="intro.last">Найманхан</span>
+      </h1>
+      <p class="intro-lead" data-i18n="intro.lead">Строю бэкенд-системы и понимаю, что от них нужно бизнесу.</p>
+      <p class="intro-aside" data-i18n="intro.aside">Универсал, который знает обо всём чуть больше, чем нужно. Говорю мало — делаю.</p>
+      <div class="intro-meta">
+        <p class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="intro.status">Открыт к стажировкам и junior backend-позициям</span></p>
+        <p class="location" data-i18n="intro.location">Алматы, Казахстан</p>
+      </div>
+      <div class="intro-actions">
+        <a class="btn btn-primary" href="#contact" data-i18n="intro.ctaContact">Связаться</a>
+        <a class="btn" href="#projects" data-i18n="intro.ctaProjects">Смотреть проекты</a>
+      </div>
+    </section>
+
+    <section id="projects" class="section" data-section="projects" aria-labelledby="projects-title">
+      <p class="label"><span class="label-num">01</span> / <span data-i18n="projects.label">Проекты</span></p>
+      <h2 id="projects-title" data-i18n="projects.title">Что я построил</h2>
+
+      <div class="cards">
+        <article class="card card-featured">
+          <h3>KeyFive WMS</h3>
+          <ul class="tags" aria-label="Стек" data-i18n-attr="aria-label:projects.stack">
+            <li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>React / TS</li><li>Kotlin</li>
+          </ul>
+          <p class="role"><span class="k" data-i18n="projects.roleLabel">Роль</span> <span data-i18n="projects.wms.role">Командный проект, курс «Основы информационных систем», КБТУ, осень 2026. Главный контрибьютор, отвечал за авторизацию и безопасность.</span></p>
+          <p data-i18n="projects.wms.desc">Система управления складом с веб-магазином и Android-приложением для сотрудников. Я сделал 2FA для админов и менеджеров, коды входа через Telegram, подтверждение входа с телефона, парольную политику, лимит попыток с блокировкой, приглашение сотрудников по ссылке, панель менеджера и пополнение баланса с блокировкой суммы в PostgreSQL, плюс тесты и документацию.</p>
+          <a class="card-link" href="https://github.com/ainiddin/WMS" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.github">Код на GitHub</span> <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="projects.food.title">Микросервисы заказа еды</h3>
+          <ul class="tags" aria-label="Стек" data-i18n-attr="aria-label:projects.stack">
+            <li>Go</li><li>Gin</li><li>PostgreSQL</li><li>Redis</li><li>RabbitMQ</li>
+          </ul>
+          <p class="role"><span class="k" data-i18n="projects.roleLabel">Роль</span> <span data-i18n="projects.food.role">Личный проект, вся разработка.</span></p>
+          <p data-i18n="projects.food.desc">Сервисы заказов на чистой архитектуре: кэш в Redis, события через RabbitMQ, тесты и CI. Сервис уведомлений в работе.</p>
+          <a class="card-link" href="https://github.com/a-naimankhan/a-naimankhan-food-ordering-microservice" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.github">Код на GitHub</span> <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="projects.bot.title">Бот дедлайнов</h3>
+          <ul class="tags" aria-label="Стек" data-i18n-attr="aria-label:projects.stack">
+            <li>Go</li><li>PostgreSQL</li><li>Docker</li><li>CI</li>
+          </ul>
+          <p class="role"><span class="k" data-i18n="projects.roleLabel">Роль</span> <span data-i18n="projects.bot.role">Личный проект, вся разработка.</span></p>
+          <p data-i18n="projects.bot.desc">Telegram-бот, который следит за моими университетскими дедлайнами. Планировщик на пуле воркеров, минимальный distroless-образ Docker, CI.</p>
+          <a class="card-link" href="https://github.com/a-naimankhan/deadline-bot" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.github">Код на GitHub</span> <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <h3>OptoMarket</h3>
+          <ul class="tags" aria-label="Стек" data-i18n-attr="aria-label:projects.stack">
+            <li>Angular</li><li>Django REST</li><li>JWT</li>
+          </ul>
+          <p class="role"><span class="k" data-i18n="projects.roleLabel">Роль</span> <span data-i18n="projects.opto.role">Команда из трёх человек: разработка функций, бизнес-решения, GitHub-процесс.</span></p>
+          <p data-i18n="projects.opto.desc">B2B-маркетплейс для оптовой торговли сельхозпродукцией. Я не только писал код, но и предлагал бизнес-решения по продукту.</p>
+          <a class="card-link" href="https://github.com/a-naimankhan/Opto-market" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.github">Код на GitHub</span> <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="projects.files.title">Система управления файлами</h3>
+          <ul class="tags" aria-label="Стек" data-i18n-attr="aria-label:projects.stack">
+            <li>Go</li><li>JWT</li><li>bcrypt</li>
+          </ul>
+          <p class="role"><span class="k" data-i18n="projects.roleLabel">Роль</span> <span data-i18n="projects.files.role">Личный проект, вся разработка.</span></p>
+          <p data-i18n="projects.files.desc">API с авторизацией на JWT и хешированием паролей через bcrypt; пул воркеров конвертирует изображения в PDF.</p>
+          <a class="card-link" href="https://github.com/a-naimankhan/File-managment-system" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.github">Код на GitHub</span> <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="projects.psy.title">Сайт для психолога</h3>
+          <ul class="tags" aria-label="Стек" data-i18n-attr="aria-label:projects.stack">
+            <li>React</li><li>TypeScript</li><li>Supabase</li>
+          </ul>
+          <p class="role"><span class="k" data-i18n="projects.roleLabel">Роль</span> <span data-i18n="projects.psy.role">Фриланс, вся разработка.</span></p>
+          <p data-i18n="projects.psy.desc">Сайт практикующего психолога, сделан и продан клиенту.</p>
+          <p class="card-note" data-i18n="projects.noLinkClient">Без ссылки: сайт принадлежит клиенту.</p>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="projects.curtain.title">Калькулятор цен на шторы</h3>
+          <ul class="tags" aria-label="Стек" data-i18n-attr="aria-label:projects.stack">
+            <li>Django REST</li><li>Python</li>
+          </ul>
+          <p class="role"><span class="k" data-i18n="projects.roleLabel">Роль</span> <span data-i18n="projects.curtain.role">Вся разработка.</span></p>
+          <p data-i18n="projects.curtain.desc">Сервис расчёта цены для сайта магазина штор; владелец видит аналитику посещаемости.</p>
+          <p class="card-note" data-i18n="projects.noLink">Ссылка появится позже.</p>
+        </article>
+      </div>
+
+      <div class="skills">
+        <h3 class="skills-title" data-i18n="skills.title">Инструменты</h3>
+        <dl class="skills-grid">
+          <div><dt data-i18n="skills.lang">Языки</dt><dd data-i18n="skills.langList">Go (основной), Python, Java</dd></div>
+          <div><dt data-i18n="skills.fw">Фреймворки</dt><dd>Gin, Django, FastAPI, Angular</dd></div>
+          <div><dt data-i18n="skills.data">Данные</dt><dd>PostgreSQL, SQLite, MongoDB, Redis</dd></div>
+          <div><dt data-i18n="skills.tools">Инструменты</dt><dd data-i18n="skills.toolsList">Git, Docker, Linux, RabbitMQ, Figma (база)</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="activities" class="section" data-section="activities" aria-labelledby="activities-title">
+      <p class="label"><span class="label-num">02</span> / <span data-i18n="activities.label">Активности</span></p>
+      <h2 id="activities-title" data-i18n="activities.title">Вне аудитории</h2>
+
+      <div class="stats">
+        <a class="stat" href="https://leetcode.com/u/Y6MxNCdAxC/" target="_blank" rel="noopener noreferrer">
+          <span class="stat-num">105</span>
+          <span class="stat-text" data-i18n="activities.leetcode">задач решено на LeetCode</span>
+        </a>
+        <a class="stat" href="https://cylabacademy.org/" target="_blank" rel="noopener noreferrer">
+          <span class="stat-num">CTF</span>
+          <span class="stat-text" data-i18n="activities.ctf">практика на CyLab Academy: веб-эксплуатация</span>
+        </a>
+        <div class="stat">
+          <span class="stat-num">30</span>
+          <span class="stat-text" data-i18n="activities.challenge">дней подряд летом: подъём в 8 утра, учёба и ежедневный влог</span>
+        </div>
+      </div>
+
+      <ul class="list">
+        <li><span class="k" data-i18n="activities.volleyballK">Волейбол</span> <span data-i18n="activities.volleyball">играю с друзьями; со школьной командой заняли 5-е место на городском межшкольном турнире.</span></li>
+        <li><span class="k" data-i18n="activities.boxingK">Бокс</span> <span data-i18n="activities.boxing">около года тренировок.</span></li>
+        <li><span class="k" data-i18n="activities.readingK">Чтение</span> <span data-i18n="activities.reading">«Атомные привычки», «Грокаем алгоритмы».</span></li>
+        <li><span class="k" data-i18n="activities.eventsK">Ивенты</span> <span data-i18n="activities.events">хожу на IT-доклады и митапы.</span></li>
+      </ul>
+    </section>
+
+    <section id="education" class="section" data-section="education" aria-labelledby="education-title">
+      <p class="label"><span class="label-num">03</span> / <span data-i18n="education.label">Учёба</span></p>
+      <h2 id="education-title" data-i18n="education.title">Где я учусь</h2>
+
+      <ol class="timeline">
+        <li>
+          <span class="when">2024–2028</span>
+          <div>
+            <h3 data-i18n="education.kbtu">Казахстанско-Британский технический университет (КБТУ)</h3>
+            <p data-i18n="education.kbtuDesc">Информационные системы, Школа информационных технологий и инженерии (SITE). Сейчас 3 курс.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2023–2024</span>
+          <div>
+            <h3 data-i18n="education.school">Частная школа «Universe», Талдыкорган</h3>
+            <p data-i18n="education.schoolDesc">11 класс, профиль — информатика.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="subjects" data-section="subjects">
+        <h3 class="subjects-title" data-i18n="subjects.title">Пройденные предметы</h3>
+        <dl class="subject-list">
+          <div><dt data-i18n="subjects.db">Базы данных</dt><dd data-i18n="subjects.dbDesc">Проектирование баз данных и SQL.</dd></div>
+          <div><dt data-i18n="subjects.storage">Хранение и анализ данных</dt><dd data-i18n="subjects.storageDesc">Анализ данных, предиктивные модели, MongoDB.</dd></div>
+          <div><dt data-i18n="subjects.networks">Компьютерные сети</dt><dd data-i18n="subjects.networksDesc">Модель OSI и то, как на самом деле работают сети.</dd></div>
+          <div><dt data-i18n="subjects.security">Основы кибербезопасности</dt><dd data-i18n="subjects.securityDesc">Социальная инженерия, безопасность ОС, межсетевые экраны, хеширование и шифрование, логирование и реагирование на инциденты.</dd></div>
+          <div><dt data-i18n="subjects.algo">Алгоритмы и структуры данных</dt><dd data-i18n="subjects.algoDesc">Big-O и выбор подходящего алгоритма под задачу.</dd></div>
+          <div><dt data-i18n="subjects.oop">Объектно-ориентированное программирование</dt><dd data-i18n="subjects.oopDesc">Паттерны проектирования, например фабричный метод и наблюдатель.</dd></div>
+          <div><dt data-i18n="subjects.pp">Принципы программирования 1 и 2</dt><dd data-i18n="subjects.ppDesc">Решение задач и олимпиадное программирование.</dd></div>
+          <div><dt data-i18n="subjects.soft">Soft Skills на английском</dt><dd data-i18n="subjects.softDesc">Коммуникация, лидерство, высоко- и низкоконтекстные культуры, написание резюме.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="plans" class="section" data-section="plans" aria-labelledby="plans-title">
+      <p class="label"><span class="label-num">04</span> / <span data-i18n="plans.label">Планы</span></p>
+      <h2 id="plans-title" data-i18n="plans.title">Куда я иду</h2>
+      <ol class="steps">
+        <li><span class="when" data-i18n="plans.nowK">Сейчас</span><p data-i18n="plans.now">Стажировка в бэкенде; углубляю Go и системный дизайн.</p></li>
+        <li><span class="when" data-i18n="plans.nextK">Дальше</span><p data-i18n="plans.next">Расту в сторону fullstack и системного анализа.</p></li>
+        <li><span class="when" data-i18n="plans.laterK">Потом</span><p data-i18n="plans.later">Соединить инженерию с бизнесом и строить собственные продукты.</p></li>
+      </ol>
+      <p class="muted" data-i18n="plans.self">Самостоятельно изучаю: CTF, Go, системный дизайн.</p>
+    </section>
+
+    <section id="contact" class="section" data-section="contact" aria-labelledby="contact-title">
+      <p class="label"><span class="label-num">05</span> / <span data-i18n="contact.label">Контакты</span></p>
+      <h2 id="contact-title" data-i18n="contact.title">Напишите мне</h2>
+      <p class="contact-lead" data-i18n="contact.lead">Быстрее всего отвечаю в Telegram. Для рабочих предложений подойдёт и LinkedIn.</p>
+      <ul class="contact-list">
+        <li><a href="https://t.me/Itachi0824" target="_blank" rel="noopener noreferrer" aria-label="Telegram: @Itachi0824 (откроется в новой вкладке)" data-i18n-attr="aria-label:contact.tgAria"><span class="k">Telegram</span><span>@Itachi0824</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.linkedin.com/in/aibar-naimankhan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn: aibar-naimankhan (откроется в новой вкладке)" data-i18n-attr="aria-label:contact.liAria"><span class="k">LinkedIn</span><span>aibar-naimankhan</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/a-naimankhan" target="_blank" rel="noopener noreferrer" aria-label="GitHub: a-naimankhan (откроется в новой вкладке)" data-i18n-attr="aria-label:contact.ghAria"><span class="k">GitHub</span><span>a-naimankhan</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://leetcode.com/u/Y6MxNCdAxC/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode: профиль (откроется в новой вкладке)" data-i18n-attr="aria-label:contact.lcAria"><span class="k">LeetCode</span><span data-i18n="contact.lcText">профиль</span><span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+
+    <section id="privacy" class="section privacy" data-section="privacy" aria-labelledby="privacy-title">
+      <p class="label"><span class="label-num">06</span> / <span data-i18n="privacy.label">Приватность</span></p>
+      <h2 id="privacy-title" data-i18n="privacy.title">Ваши данные</h2>
+      <p data-i18n="privacy.text">Сайт не использует cookies, аналитику и формы и не собирает никаких данных о посетителях. Он хранит только выбранный язык — в вашем же браузере (localStorage), и вы можете удалить его в любой момент.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 <span data-i18n="footer.name">Айбар Найманхан</span></p>
+    <p><a href="https://github.com/a-naimankhan/tsis01-24B031919" target="_blank" rel="noopener noreferrer" data-i18n="footer.source">Исходный код сайта</a></p>
+  </footer>
+</body>
+</html>
