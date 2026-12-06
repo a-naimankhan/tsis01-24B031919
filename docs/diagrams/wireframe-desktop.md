@@ -19,13 +19,14 @@ Low-fidelity layout. Boxes show structure only; text is placeholder labels, not 
 |  [ Contact ]  [ See projects ]                                                       |
 +--------------------------------------------------------------------------------------+
 |  01 / PROJECTS                                                                       |  data-section=projects
-|  +------------------------------------+  +------------------------------------+      |
-|  | Project title            stack tags|  | Project title            stack tags|      |  2-column grid
-|  | Role: ...                          |  | Role: ...                          |      |
-|  | What it does / outcome             |  | What it does / outcome             |      |
-|  | -> GitHub                          |  | -> GitHub                          |      |
-|  +------------------------------------+  +------------------------------------+      |
-|  (more cards)                                                                        |
+|  +--------------------------------------------------------------------------------+  |
+|  | 01                       | Role: ...                                           |  |  one project per row,
+|  | Project title            | What it does / outcome                              |  |  read top to bottom
+|  | [stack] [tags]           | -> GitHub                                           |  |
+|  +--------------------------------------------------------------------------------+  |
+|  | 02  ...                  | ...                                                 |  |
+|  +--------------------------------------------------------------------------------+  |
+|  (7 projects in total)                                                               |
 |  Skills: grouped lists, each item tied to a project                                  |
 +--------------------------------------------------------------------------------------+
 |  02 / ACTIVITIES                                                                     |  data-section=activities

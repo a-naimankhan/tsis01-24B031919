@@ -477,6 +477,16 @@ h3 { font-size: 1.125rem; line-height: 1.3; font-weight: 700; }
 }
 .card:hover { background: var(--bg-raised); }
 .card h3 { font-size: 1.375rem; }
+.card-head { display: flex; flex-direction: column; gap: .875rem; }
+.cards { counter-reset: project; }
+.card-head::before {
+  counter-increment: project;
+  content: counter(project, decimal-leading-zero);
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  letter-spacing: .08em;
+  color: var(--muted);
+}
 .card-featured h3 { color: var(--accent); }
 
 .tags {
@@ -727,9 +737,18 @@ a.stat:hover .stat-num { color: var(--accent); }
 
   .intro-actions { flex-direction: row; }
 
-  .cards { grid-template-columns: repeat(2, 1fr); }
-  .card { padding: 2rem; }
-  .card-featured { grid-column: 1 / -1; }
+  /* One project per row, read top to bottom: title and stack on the left, details on the right. */
+  .card {
+    display: grid;
+    grid-template-columns: minmax(12rem, 1fr) 2fr;
+    column-gap: 3rem;
+    row-gap: .875rem;
+    align-content: start;
+    padding: 2rem;
+  }
+  .card-head { grid-column: 1; grid-row: 1 / span 3; align-self: start; }
+  .card > :not(.card-head) { grid-column: 2; }
+  .card-link, .card-note { margin-top: 0; padding-top: 0; }
 
   .skills-grid { grid-template-columns: repeat(2, 1fr); column-gap: 2rem; }
 
@@ -756,10 +775,8 @@ a.stat:hover .stat-num { color: var(--accent); }
 
   .intro { padding-top: 7rem; padding-bottom: 6rem; }
 
-  .cards { grid-template-columns: repeat(3, 1fr); }
-  .card-featured { grid-column: span 2; }
-  /* 7 cards with the featured one taking 2 cells = 8 cells; the last card takes 2 more to close the row. */
-  .cards > .card:last-child { grid-column: span 2; }
+  .card { grid-template-columns: minmax(16rem, 1fr) 2fr; padding: 2.5rem 2rem; }
+  .card > :not(.card-head) { max-width: 62ch; }
 
   .privacy { display: grid; grid-template-columns: 1fr 2fr; column-gap: 2rem; }
   .privacy .label { grid-column: 1 / -1; }
