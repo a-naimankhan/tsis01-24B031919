@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-Test log: [tests.csv](tests.csv) (24 tests on 2026-12-06; every acceptance criterion AC-01…AC-11 is covered
+Test log: [tests.csv](tests.csv) (25 tests on 2026-12-06; every acceptance criterion AC-01…AC-11 is covered
 at least once). Traceability: requirement (FR/NFR) → user story → acceptance criterion → test → result,
 using the `parent` column of [requirements.csv](requirements.csv) and the `ac_id` column of tests.csv.
 
@@ -48,12 +48,13 @@ What the scripts checked and returned on the live site:
 
 ## Manual user testing
 
-Not done yet at the time of writing. Planned: one other person opens the live site on their own phone,
-switches all three languages, uses the menu and opens the contact links, and says what was unclear.
-The result, the person's role (not their name) and any defects will be added here and to tests.csv.
+On 2026-12-06 one other person (not named here) opened the live site on their own iPhone, together with the
+owner (T-25). The page looked the same as on the owner's device, all text was read without problems and the
+animations (typing status line, Contact button) worked. Neither of them found a defect. The browser version was
+not recorded and no screenshot was taken.
 
-Browsers so far: Chromium (Claude Code built-in browser) for all automated tests, and the owner's desktop
-Chrome while reviewing the deployed site. Firefox, Edge and a phone browser are part of the manual test.
+Browsers covered: Chromium (Claude Code built-in browser) for all automated tests, the owner's desktop Chrome
+while reviewing the deployed site, and an iPhone in the manual test. Firefox and Edge were not tested.
 
 ## Defects and corrections
 
