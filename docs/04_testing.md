@@ -48,13 +48,14 @@ What the scripts checked and returned on the live site:
 
 ## Manual user testing
 
-On 2026-12-06 one other person (not named here) opened the live site on their own iPhone, together with the
+On 2026-12-06 one other person (not named here) opened the live site on their own iPhone in Safari (the default browser, from a shared
+link), together with the
 owner (T-25). The page looked the same as on the owner's device, all text was read without problems and the
-animations (typing status line, Contact button) worked. Neither of them found a defect. The browser version was
-not recorded and no screenshot was taken.
+animations (typing status line, Contact button) worked. Neither of them found a defect. The Safari version was not
+recorded and no screenshot was taken.
 
 Browsers covered: Chromium (Claude Code built-in browser) for all automated tests, the owner's desktop Chrome
-while reviewing the deployed site, and an iPhone in the manual test. Firefox and Edge were not tested.
+while reviewing the deployed site, and Safari on an iPhone in the manual test. Firefox and Edge were not tested.
 
 ## Defects and corrections
 
