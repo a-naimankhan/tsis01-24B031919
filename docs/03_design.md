@@ -34,6 +34,8 @@ src/
   js/lang/kk.js     dictionary: key -> Kazakh text
   js/i18n.js        language switching and persistence
   js/nav.js         mobile menu and active-section highlight
+  js/typing.js      decorative typing effect of the status line (off under reduced motion)
+  .htaccess         custom 404 page and HTTP -> HTTPS redirect (Apache on InfinityFree)
 ```
 
 Responsibilities:
@@ -44,6 +46,8 @@ Responsibilities:
 - **i18n.js** replaces texts, updates `<html lang>`, title and meta description, marks the active button and
   saves the choice.
 - **nav.js** opens and closes the mobile menu and highlights the section currently on screen.
+- **typing.js** only decorates: it retypes the status line in a loop; the real text stays in the page for
+  screen readers and translation, and nothing moves when the visitor prefers reduced motion.
 - **styles.css** contains all visual rules; no inline styles.
 
 ## Navigation
@@ -92,8 +96,8 @@ Direction "tech brutalism", decided with the owner in T1:
 | Display and body type | IBM Plex Sans 700 / 400 (self-hosted) | Name and section titles very bold and very large; body text |
 | Label type | IBM Plex Mono 400 (self-hosted), small, uppercase | Section numbers (`01 / PROJECTS`), dates, tags |
 
-Rules: sharp corners, no gradients, no glass, no shadows, no skill bars. Motion only for the intro reveal,
-active-link change and hover; all of it is disabled under `prefers-reduced-motion`. Colour pairs are checked
+Rules: sharp corners, no gradients, no glass, no shadows, no skill bars. Motion only for the intro reveal, the typing status line,
+active-link change and hover (the Contact button pleads "pls :3" on hover or focus); all of it is disabled under `prefers-reduced-motion`. Colour pairs are checked
 for WCAG 2.1 AA contrast during testing (NFR-03).
 
 ## Design decisions and trade-offs

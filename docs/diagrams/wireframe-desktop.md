@@ -34,7 +34,7 @@ Low-fidelity layout. Boxes show structure only; text is placeholder labels, not 
 +--------------------------------------------------------------------------------------+
 |  03 / EDUCATION                                                                      |  data-section=education
 |  2024-2028  KBTU - Information Systems (SITE)                                        |  timeline rows
-|  2023-2024  Private School "Universe", Taldykorgan                                   |
+|  2023-2024  Private School "Innoverse", Taldyqorgan                                  |
 |                                                                                      |
 |  Completed subjects                                                                  |  data-section=subjects
 |  Databases ............ one line   | Computer Networks ...... one line               |

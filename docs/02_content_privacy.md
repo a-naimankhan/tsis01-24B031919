@@ -23,7 +23,7 @@ Russian is the default language and is written first; English and Kazakh follow 
 | C-11 | activities | Volleyball (school team, 5th place at a city inter-school tournament), boxing (about one year) | Owner | Owner | planned | planned | planned |
 | C-12 | activities | 30-day summer challenge (daily video log, 8 am wake-up, study); reading; IT talks and meetups | Owner | Owner | planned | planned | planned |
 | C-13 | education | KBTU, Information Systems, School of Information Technology and Engineering, 2024–2028 | Owner | Owner | planned | planned | planned |
-| C-14 | education | Private School "Universe", Taldykorgan, grade 11 (2023–2024), informatics profile | Owner | Owner | planned | planned | planned |
+| C-14 | education | Private School "Innoverse", Taldyqorgan, grade 11 (2023–2024), informatics profile | Owner | Owner | planned | planned | planned |
 | C-15 | subjects | Completed subjects with one-line descriptions: Databases, Data Storage and Analysis, Computer Networks, Cybersecurity Essentials, Algorithms and Data Structures, Object-Oriented Programming, Principles of Programming 1 and 2, Soft Skills in English | Owner | Owner | planned | planned | planned |
 | C-16 | plans | Backend first, then broader systems work; long-term move toward business; next steps (system design, Go, first hackathon) | Owner | Owner | planned | planned | planned |
 | C-17 | contact | Links: Telegram `@Itachi0824`, LinkedIn `aibar-naimankhan`, GitHub `a-naimankhan`, LeetCode profile | Owner's public profiles | Owner | planned | planned | planned |

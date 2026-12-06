@@ -375,7 +375,6 @@ h3 { font-size: 1.125rem; line-height: 1.3; font-weight: 700; }
   width: .5rem;
   height: .5rem;
   background: var(--accent);
-  animation: blink 1.6s steps(1) infinite;
 }
 .location { color: var(--muted); }
 
@@ -401,7 +400,46 @@ h3 { font-size: 1.125rem; line-height: 1.3; font-weight: 700; }
 }
 .btn:hover { border-color: var(--accent); color: var(--accent); }
 .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-.btn-primary:hover { background: transparent; color: var(--accent); }
+.btn-primary:hover { background: var(--accent); color: var(--bg); }
+
+/* "Contact" button: on hover or keyboard focus it begs a little.
+   Both labels share one grid cell, so the button never changes size. */
+.btn-beg { display: inline-grid; place-items: center; }
+.btn-beg > span { grid-area: 1 / 1; transition: opacity .15s, transform .15s var(--ease); }
+.beg-hover { opacity: 0; transform: translateY(6px); text-transform: none; letter-spacing: .02em; }
+.btn-beg:hover,
+.btn-beg:focus-visible { animation: plead .5s var(--ease); box-shadow: none; }
+.btn-beg:hover .beg-default,
+.btn-beg:focus-visible .beg-default { opacity: 0; transform: translateY(-6px); }
+.btn-beg:hover .beg-hover,
+.btn-beg:focus-visible .beg-hover { opacity: 1; transform: none; }
+
+@keyframes plead {
+  0%, 100% { transform: rotate(0); }
+  20% { transform: rotate(-2.5deg); }
+  40% { transform: rotate(2deg); }
+  60% { transform: rotate(-1.5deg); }
+  80% { transform: rotate(1deg); }
+}
+
+/* Status line typing effect (js/typing.js). The full text stays in the DOM for screen readers
+   and search engines and keeps the box size; while typing it is transparent and the typed copy
+   is drawn on top. Without JS or with reduced motion the full text is simply shown. */
+.type { display: inline-grid; }
+.type > span { grid-area: 1 / 1; }
+.type-live { display: none; }
+.type.is-typing .type-full { color: transparent; }
+.type.is-typing .type-live { display: inline; }
+.type-live::after {
+  content: "";
+  display: inline-block;
+  width: .55em;
+  height: 1em;
+  margin-left: .15em;
+  vertical-align: -.15em;
+  background: var(--accent);
+  animation: blink 1s steps(1) infinite;
+}
 
 /* Intro reveal (disabled under prefers-reduced-motion) */
 .intro > * { animation: rise .6s var(--ease) both; }
@@ -415,7 +453,7 @@ h3 { font-size: 1.125rem; line-height: 1.3; font-weight: 700; }
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: none; }
 }
-@keyframes blink { 50% { opacity: .2; } }
+@keyframes blink { 50% { opacity: 0; } }
 
 /* ---------- Projects ---------- */
 

@@ -42,6 +42,13 @@ classDiagram
         +highlightActiveSection()
     }
 
+    class Typing {
+        <<js/typing.js>>
+        +start()
+        -type(text, i)
+        -erase(text, i)
+    }
+
     class LocalStorage {
         <<browser>>
         +lang
@@ -59,4 +66,6 @@ classDiagram
     I18n --> LocalStorage : saves choice
     I18n --> IndexPage : updates texts and lang
     Navigation --> IndexPage : menu and active link
+    IndexPage ..> Typing : loads
+    Typing --> IndexPage : retypes status line
     NotFoundPage ..> Stylesheet : styled by
