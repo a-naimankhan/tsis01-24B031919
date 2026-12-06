@@ -29,7 +29,7 @@ https://24b031919.freedev.app
   the T6 tests). After the second re-upload all 9 site files on the server were byte-for-byte identical to the
   repository (T-22).
 - Final upload: the files changed by the agent code review (`.htaccess`, `css/styles.css`, `js/typing.js`,
-  `js/nav.js`, `js/i18n.js`) before the v1.0 tag; checked on the live site afterwards (see Checks).
+  `js/nav.js`, `js/i18n.js`) before the v1.0 tag; all 9 files identical to the repository afterwards (T-28).
 
 Deployment is manual (File Manager or FTP); there is no build step, so `src/` is uploaded as it is, including the
 hidden `.htaccess`.
@@ -56,6 +56,7 @@ All on https://24b031919.freedev.app, details in [tests.csv](tests.csv) and [04_
 - Forms: the site has none by design (T-17).
 - Live files identical to the repository after re-upload (T-22); fixes for T-03 and T-11 retested live (T-23, T-24).
 - Manual test by another person on an iPhone in Safari (T-25).
+- After the review fixes: files identical, typing once, folders 403, `nosniff` and `no-referrer` headers sent (T-28).
 
 ## Hosting limitations
 

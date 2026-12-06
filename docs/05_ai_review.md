@@ -41,7 +41,7 @@ no `innerHTML`, `http://` or inline styles; all 12 external links have `rel="noo
 contrast 16.35:1 (text), 7.52:1 (muted), 14.65:1 (accent) on the background.
 
 Every finding was checked by reading the code before a decision; behaviour changes were then checked in the
-browser (T-26, T-27).
+browser (T-26, T-27) and, after the owner uploaded them, on the live site (T-28).
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ browser (T-26, T-27).
 | R-03 | Restoring the scroll position after a language switch fights scroll anchoring and animates because of `scroll-behavior: smooth`. | Accepted | Verified: `scrollTo(x, y)` with `html { scroll-behavior: smooth }`. Kept the restore (needed in browsers without anchoring) but with `behavior: "instant"`. | `src/js/i18n.js`; T-27 (language switch rechecked) |
 | R-04 | In Windows High Contrast (forced colours) the transparent full text is recoloured, so two copies of the status overlap while typing. | Accepted | The hiding relies on `color: transparent`, which forced-colours mode overrides. Added a `forced-colors` media query that shows only the full text. Not tested in High Contrast mode. | `src/css/styles.css` |
 | R-05 | The Contact button swaps its visible text on keyboard focus while its accessible name stays "Связаться" (Label in Name); limit the swap to mouse hover. | Rejected | Showing the effect on keyboard focus too was a deliberate choice in exchange 03, accepted by the owner, so keyboard users see the same thing as mouse users. The persistent, default label equals the accessible name; the swapped text is a short, `aria-hidden` joke, and the reviewer itself called this borderline. | `src/index.html`, `src/css/styles.css` unchanged; decision in exchange 03 |
-| R-06 | `.htaccess` sends no security headers and does not turn off directory listing: add `Options -Indexes`, HSTS, `X-Content-Type-Options`, `Referrer-Policy` and a CSP. | Corrected | Added `Options -Indexes`, `nosniff` and `Referrer-Policy: no-referrer`. Did not add the CSP: InfinityFree first serves its own anti-bot page with a script (`aes.js`), and a CSP we cannot test against it could lock visitors out. Did not add HSTS: the free `freedev.app` subdomain belongs to the host. | `src/.htaccess`; live check after the owner's upload |
+| R-06 | `.htaccess` sends no security headers and does not turn off directory listing: add `Options -Indexes`, HSTS, `X-Content-Type-Options`, `Referrer-Policy` and a CSP. | Corrected | Added `Options -Indexes`, `nosniff` and `Referrer-Policy: no-referrer`. Did not add the CSP: InfinityFree first serves its own anti-bot page with a script (`aes.js`), and a CSP we cannot test against it could lock visitors out. Did not add HSTS: the free `freedev.app` subdomain belongs to the host. | `src/.htaccess`; T-28 (403 on folders, both headers sent) |
 | R-07 | Without JavaScript the language buttons are visible but do nothing. | Accepted | Verified: only the menu button was hidden under `html:not(.js)`. The switch is now hidden too; the page stays complete in Russian. | `src/css/styles.css` |
 | R-08 | Dead and duplicated CSS: unused `counter-reset: step`, `box-shadow: none` where no shadow exists, `.cards` declared twice. | Accepted | Verified all three. Removed the dead rules and merged `.cards`. `main { display: block }` kept as harmless. | `src/css/styles.css`; project numbers 01–07 rechecked |
 
