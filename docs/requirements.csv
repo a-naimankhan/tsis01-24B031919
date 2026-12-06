@@ -7,7 +7,7 @@ FR-05,FR,,"Activities section shows achievements, extracurricular activities and
 FR-06,FR,,"Education section shows KBTU, the Information Systems major, year of study, previous high school and completed subjects with accurate short descriptions",high,1
 FR-07,FR,,Plans section describes future study and career plans,medium,1
 FR-08,FR,,"Contact section provides Telegram, LinkedIn, GitHub and LeetCode links with labels in the current language; links open in a new tab over HTTPS",high,1
-FR-09,FR,,"Privacy section states what data the site stores, that there are no cookies, analytics or forms and that no visitor data is collected",high,1
+FR-09,FR,,"Privacy section states what data the site stores, that there are no analytics, trackers or forms, that no visitor data is collected and which technical cookie the hosting sets",high,1
 FR-10,FR,,"Sticky navigation links to every section and highlights the current one; on small screens sections are in a menu while language buttons stay visible",high,1
 FR-11,FR,,"If JavaScript fails the page still shows complete Russian content (the default language), and unknown URLs show a custom 404 page with a link home",medium,2
 NFR-01,NFR,,Responsiveness: layout is usable from 375 px to 1920 px wide with no horizontal scrolling at 375 px,high,1
@@ -34,6 +34,6 @@ US-06,US,FR-10,"As a mobile visitor, I want to move between sections on my phone
 AC-08,AC,US-06,"Given a 375 px wide screen, When I open the menu and tap a section, Then the page scrolls to that section, the menu closes and there is no horizontal scrolling",high,1
 AC-11,AC,US-06,"Given a 375 px wide screen, When the page loads, Then the RU, EN and KK buttons are visible without opening the menu",high,1
 US-07,US,FR-09,"As a privacy-aware visitor, I want to know what the site does with my data so that I can trust it",high,1
-AC-09,AC,US-07,"Given the privacy section, When I read it, Then it says the site uses no cookies or analytics, stores only the language choice in my browser and collects no data about me",high,1
+AC-09,AC,US-07,"Given the privacy section, When I read it, Then it says the site uses no analytics or trackers, stores only the language choice in my browser, collects no data about me and names the hosting's technical cookie",high,1
 US-08,US,FR-10,"As a keyboard-only visitor, I want to use the whole site without a mouse so that the site is accessible to me",medium,1
 AC-10,AC,US-08,"Given I use only the keyboard, When I press Tab from the top of the page, Then focus moves through the skip link, navigation, language buttons and contact links in order with a visible focus indicator",medium,1

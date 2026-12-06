@@ -80,7 +80,8 @@ language code `kk`.
 | Site files | InfinityFree `htdocs/` (copy of `src/`) | Static hosting over HTTPS |
 | Source and history | GitHub repository (public) | Version control and backup of the source |
 | Visitor's language choice | Browser `localStorage`, key `lang` | Remember the choice without cookies or a server |
-| Visitor data | Not stored anywhere | No forms, cookies or analytics (see T2) |
+| Visitor data | Not stored anywhere | No forms, tracking cookies or analytics (see T2) |
+| Hosting anti-bot cookie `__test` | Visitor's browser, set by InfinityFree | Hosting protection on the free plan; outside the site's control, disclosed in the privacy section |
 
 ## Visual design
 

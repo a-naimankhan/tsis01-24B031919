@@ -21,8 +21,9 @@ One static page with sections: intro, projects, activities, education with compl
 contact links and a privacy statement, plus a custom 404 page.
 
 - Three languages (RU default, EN, KK) switched with one tap from anywhere; the choice is remembered in the
-  browser (`localStorage`), and the page stays complete in Russian without JavaScript.
-- No login, forms, cookies, analytics or third-party requests; contact is by Telegram, LinkedIn and GitHub links.
+  browser (`localStorage`), and the page source is complete in Russian without JavaScript
+  (on InfinityFree the hosting's own anti-bot check needs JavaScript on the first visit).
+- No login, forms, analytics, trackers or third-party requests (the free hosting adds one anti-bot cookie, disclosed on the site); contact is by Telegram, LinkedIn and GitHub links.
 - Responsive from 375 px, keyboard accessible, reduced-motion aware, HTTPS only.
 
 Requirements, privacy decisions, design and test results are in [docs/](docs/).

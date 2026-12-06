@@ -111,7 +111,7 @@ window.I18N_DICT.en = {
   "contact.lcText": "profile",
   "privacy.label": "Privacy",
   "privacy.title": "Your data",
-  "privacy.text": "This site uses no cookies, analytics or forms and collects no data about visitors. It stores only the language you choose, in your own browser (localStorage), and you can delete it at any time.",
+  "privacy.text": "This site uses no analytics, trackers or forms and collects no data about visitors. The site itself stores only the language you choose, in your own browser (localStorage), and you can delete it at any time. The free hosting, InfinityFree, sets one technical cookie (__test) to block bots; it holds no personal data.",
   "footer.name": "Aibar Naimankhan",
   "footer.source": "Source code of this site"
 };

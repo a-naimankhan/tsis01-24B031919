@@ -91,8 +91,10 @@ Visitors contact the owner through channels recruiters and engineers already use
 Telegram (`@Itachi0824`), LinkedIn and GitHub, plus the public LeetCode profile.
 No email address, phone number or contact form is published, so the site collects no personal data from visitors.
 
-Privacy statement (English draft; Russian and Kazakh versions are written in the same words):
+Privacy statement (English; Russian and Kazakh versions say the same). Updated on 2026-12-06 after testing the
+deployed site showed that InfinityFree adds an anti-bot cookie `__test` that the site cannot switch off (test T-11):
 
-> This site uses no cookies, analytics or forms and does not collect any data about you.
-> Your language choice is saved only in your own browser. Links to other sites open their own pages,
+> This site uses no analytics, trackers or forms and does not collect any data about you.
+> Your language choice is saved only in your own browser. The free hosting (InfinityFree) sets one
+> technical cookie (`__test`) to block bots; it holds no personal data. Links to other sites open their own pages,
 > which have their own privacy rules.
