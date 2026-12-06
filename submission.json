@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031919",
+  "full_name": "Naimankhan Aibar",
+  "group": "Tue, 16 - 19",
+  "site_url": "https://24b031919.freedev.app",
+  "repo_url": "https://github.com/a-naimankhan/tsis01-24B031919",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Claude Code",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,10 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "English and Kazakh are applied by JavaScript; without JavaScript the page is shown in Russian only",
+    "Free InfinityFree hosting: no uptime guarantee and daily request limits",
+    "Two projects (freelance client site, curtain price calculator) have no public link",
+    "No contact form by design; visitors use Telegram, LinkedIn or GitHub"
+  ]
 }

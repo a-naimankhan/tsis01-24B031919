@@ -1,33 +1,36 @@
 # Content, privacy and ethics
 
-Review date: 2026-12-05. Owner of all personal content: Naimankhan Aibar.
+Review date: 2026-12-05; texts reviewed by the owner on 2026-12-06. Owner of all personal content: Naimankhan Aibar.
 Every claim on the site is provided by the owner and checked by him before release.
 
 ## Content inventory (kk, ru, en)
 
 Status values: `planned` (text not written yet), `draft` (written, not reviewed), `reviewed` (checked by the owner).
+On 2026-12-06 the owner, a native Kazakh and Russian speaker, read all three language versions on the running site;
+his corrections (school name, OOP and algorithms descriptions) were applied in commit `8acf84a`.
 Russian is the default language and is written first; English and Kazakh follow the same structure and terms.
 
 | ID | Section (`data-section`) | Item | Source | Owner | RU | EN | KK |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| C-01 | all | Page title, meta description, navigation labels, language buttons | Written by owner with AI help | Owner | planned | planned | planned |
-| C-02 | intro | Name, positioning line, availability status, short introduction | Owner | Owner | planned | planned | planned |
-| C-03 | projects | KeyFive WMS (team project; owner's part: authentication and security, staff onboarding, manager panel, payments) | Public repository `ainiddin/WMS`, owner's commits | Owner (his part); repository owner `ainiddin` | planned | planned | planned |
-| C-04 | projects | deadline-bot (Go Telegram bot) | Public repository `a-naimankhan/deadline-bot` | Owner | planned | planned | planned |
-| C-05 | projects | Food ordering microservices (Go, PostgreSQL, Redis, RabbitMQ) | Public repository `a-naimankhan/a-naimankhan-food-ordering-microservice` | Owner | planned | planned | planned |
-| C-06 | projects | OptoMarket (team of three, B2B wholesale marketplace) | Public repository `a-naimankhan/Opto-market` | Owner and two teammates | planned | planned | planned |
-| C-07 | projects | File management system (Go API, image-to-PDF worker pool) | Public repository `a-naimankhan/File-managment-system` | Owner | planned | planned | planned |
-| C-08 | projects | Freelance website for a private client (built, deployed, revised, sold) | Owner's description only | Owner (work); client not named | planned | planned | planned |
-| C-09 | projects | Skills and tools, each tied to a project where it was used | Owner | Owner | planned | planned | planned |
-| C-10 | activities | 105 LeetCode problems; CTF challenges on CyLab Academy (web exploitation) | Public LeetCode profile; owner | Owner | planned | planned | planned |
-| C-11 | activities | Volleyball (school team, 5th place at a city inter-school tournament), boxing (about one year) | Owner | Owner | planned | planned | planned |
-| C-12 | activities | 30-day summer challenge (daily video log, 8 am wake-up, study); reading; IT talks and meetups | Owner | Owner | planned | planned | planned |
-| C-13 | education | KBTU, Information Systems, School of Information Technology and Engineering, 2024–2028 | Owner | Owner | planned | planned | planned |
-| C-14 | education | Private School "Innoverse", Taldyqorgan, grade 11 (2023–2024), informatics profile | Owner | Owner | planned | planned | planned |
-| C-15 | subjects | Completed subjects with one-line descriptions: Databases, Data Storage and Analysis, Computer Networks, Cybersecurity Essentials, Algorithms and Data Structures, Object-Oriented Programming, Principles of Programming 1 and 2, Soft Skills in English | Owner | Owner | planned | planned | planned |
-| C-16 | plans | Backend first, then broader systems work; long-term move toward business; next steps (system design, Go, first hackathon) | Owner | Owner | planned | planned | planned |
-| C-17 | contact | Links: Telegram `@Itachi0824`, LinkedIn `aibar-naimankhan`, GitHub `a-naimankhan`, LeetCode profile | Owner's public profiles | Owner | planned | planned | planned |
-| C-18 | privacy | Short privacy statement | Owner | Owner | planned | planned | planned |
+| C-01 | all | Page title, meta description, navigation labels, language buttons | Written by owner with AI help | Owner | reviewed | reviewed | reviewed |
+| C-02 | intro | Name, positioning line, availability status, short introduction | Owner | Owner | reviewed | reviewed | reviewed |
+| C-03 | projects | KeyFive WMS (team project; owner's part: authentication and security, staff onboarding, manager panel, payments) | Public repository `ainiddin/WMS`, owner's commits | Owner (his part); repository owner `ainiddin` | reviewed | reviewed | reviewed |
+| C-04 | projects | deadline-bot (Go Telegram bot) | Public repository `a-naimankhan/deadline-bot` | Owner | reviewed | reviewed | reviewed |
+| C-05 | projects | Food ordering microservices (Go, PostgreSQL, Redis, RabbitMQ) | Public repository `a-naimankhan/a-naimankhan-food-ordering-microservice` | Owner | reviewed | reviewed | reviewed |
+| C-06 | projects | OptoMarket (team of three, B2B wholesale marketplace) | Public repository `a-naimankhan/Opto-market` | Owner and two teammates | reviewed | reviewed | reviewed |
+| C-07 | projects | File management system (Go API, image-to-PDF worker pool) | Public repository `a-naimankhan/File-managment-system` | Owner | reviewed | reviewed | reviewed |
+| C-08 | projects | Freelance website for a private client (built, deployed, revised, sold) | Owner's description only | Owner (work); client not named | reviewed | reviewed | reviewed |
+| C-09 | projects | Grouped skills list (languages, frameworks, data, tools), all used in the projects above | Owner | Owner | reviewed | reviewed | reviewed |
+| C-19 | projects | Curtain price calculator (Django REST service for a curtain shop website, traffic analytics for the owner); no link in v1.0 | Owner's description; repository not linked until its README is rewritten | Owner | reviewed | reviewed | reviewed |
+| C-10 | activities | 105 LeetCode problems; CTF challenges on CyLab Academy (web exploitation) | Public LeetCode profile; owner | Owner | reviewed | reviewed | reviewed |
+| C-11 | activities | Volleyball (school team, 5th place at a city inter-school tournament), boxing (about one year) | Owner | Owner | reviewed | reviewed | reviewed |
+| C-12 | activities | 30-day summer challenge (daily video log, 8 am wake-up, study); reading; IT talks and meetups | Owner | Owner | reviewed | reviewed | reviewed |
+| C-13 | education | KBTU, Information Systems, School of Information Technology and Engineering, 2024–2028 | Owner | Owner | reviewed | reviewed | reviewed |
+| C-14 | education | Private School "Innoverse", Taldyqorgan, grade 11 (2023–2024), informatics profile | Owner | Owner | reviewed | reviewed | reviewed |
+| C-15 | subjects | Completed subjects with one-line descriptions: Databases, Data Storage and Analysis, Computer Networks, Cybersecurity Essentials, Algorithms and Data Structures, Object-Oriented Programming, Principles of Programming 1 and 2, Soft Skills in English | Owner | Owner | reviewed | reviewed | reviewed |
+| C-16 | plans | Now: backend internship, Go and system design; next: fullstack and systems analysis; later: engineering combined with business; self-study: CTF, Go, system design | Owner | Owner | reviewed | reviewed | reviewed |
+| C-17 | contact | Links: Telegram `@Itachi0824`, LinkedIn `aibar-naimankhan`, GitHub `a-naimankhan`, LeetCode profile | Owner's public profiles | Owner | reviewed | reviewed | reviewed |
+| C-18 | privacy | Short privacy statement | Owner | Owner | reviewed | reviewed | reviewed |
 
 Images and external items:
 

@@ -1,4 +1,4 @@
-URL: https://
+URL: https://24b031919.freedev.app
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required (the site has no login)
+Known limitations: English and Kazakh are applied by JavaScript (without it the page is in Russian only); free InfinityFree hosting has no uptime guarantee and daily request limits; two projects (freelance client site, curtain price calculator) have no public link; no contact form by design (Telegram, LinkedIn, GitHub links instead).
